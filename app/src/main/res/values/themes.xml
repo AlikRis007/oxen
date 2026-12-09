@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nexo_bg">#14161B</color>
+    <style name="Theme.Nexo" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/nexo_bg</item>
+        <item name="android:statusBarColor">@color/nexo_bg</item>
+        <item name="android:navigationBarColor">@color/nexo_bg</item>
+    </style>
+</resources>
